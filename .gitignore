@@ -1,0 +1,6 @@
+# Ignorar cache e arquivos temporários
+__pycache__/
+*.pyc
+
+# Ignorar variáveis sensíveis
+.env
