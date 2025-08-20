@@ -147,35 +147,4 @@ async def on_ready():
         atualizar_embed_automaticamente.start()
 
 
-bot.run("MTQwNzA0Mjg2MDgxMjg2NTU3Ng.Ghbqva.G4O6nXw2vgerziIa1kg9hV0gwT_2mQoHe3ggLU")
-
-import os
-import discord
-from discord.ext import commands
-from dotenv import load_dotenv
-
-# Carregar as variáveis do .env
-load_dotenv()
-TOKEN = os.getenv("MTQwNzA0Mjg2MDgxMjg2NTU3Ng.Ghbqva.G4O6nXw2vgerziIa1kg9hV0gwT_2mQoHe3ggLU")
-
-# Configurar intents para o bot
-intents = discord.Intents.default()
-intents.messages = True
-intents.guilds = True
-
-# Inicializar o bot
-bot = commands.Bot(command_prefix="!", intents=intents)
-
-# Evento quando o bot estiver online
-@bot.event
-async def on_ready():
-    print(f"✅ Bot {bot.user} está online!")
-
-# Comando de teste
-@bot.command()
-async def ping(ctx):
-    await ctx.send("🏓 Pong!")
-
-# Rodar o bot
-bot.run("MTQwNzA0Mjg2MDgxMjg2NTU3Ng.Ghbqva.G4O6nXw2vgerziIa1kg9hV0gwT_2mQoHe3ggLU")
-
+bot.run("MTQwNzA0Mjg2MDgxMjg2NTU3Ng.Gj9vzH.48F2NEn5gcNmbt2Lh36fJRmkWwreCN41Oyn0N4")
